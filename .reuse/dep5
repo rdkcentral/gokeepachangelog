@@ -1,7 +1,7 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: gokeepachangelog
 Upstream-Contact: John Bass <johnbass1017@yahoo.com>
-Source: https://github.com/xmidt-org/gokeepachangelog
+Source: https://github.com/rdkcentral/gokeepachangelog
 
 Files: go.* NOTICE *.md .whitesource .gitignore
 Copyright: SPDX-FileCopyrightText: 2025 Comcast Cable Communications Management, LLC

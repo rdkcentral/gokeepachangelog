@@ -1,4 +1,4 @@
-module github.com/xmidt-org/gokeepachangelog
+module github.com/rdkcentral/gokeepachangelog
 
 go 1.24
 
